@@ -1,0 +1,21 @@
+# ---- 发布产物：走 GitHub Release 附件，不进版本库 ----
+Eciyuan.exe
+*.zip
+*.7z
+
+# ---- 运行时生成（含个人配置与 B 站登录态，绝不提交）----
+config.json
+bili_login.json
+messages.jsonl
+手机扫码访问.png
+_selftest/
+*.log
+
+# ---- 构建缓存 / 系统垃圾 ----
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+Thumbs.db
+desktop.ini
+.DS_Store
